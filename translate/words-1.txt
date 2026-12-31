@@ -1,0 +1,240 @@
+# English || Français || Tiếng Việt
+# Change any French or Vietnamese wording here, then run:  python translate/build.py
+
+# --- Menus and shared words
+Main || Navigation principale || Menu chính
+Home || Accueil || Trang chủ
+About Us || À propos || Giới thiệu
+Services || Services || Dịch vụ
+Support || Assistance || Hỗ trợ
+Industries || Secteurs || Ngành nghề
+Contact || Contact || Liên hệ
+Menu || Menu || Menu
+Language: English || Langue : français || Ngôn ngữ: Tiếng Việt
+Start a project || Lancer un projet || Bắt đầu dự án
+Show Home sections || Afficher les sections de l’accueil || Hiện các mục của trang chủ
+Show About Us topics || Afficher les rubriques À propos || Hiện các mục giới thiệu
+Show website types || Afficher les types de sites || Hiện các loại website
+Show support topics || Afficher les rubriques d’assistance || Hiện các mục hỗ trợ
+Show industries || Afficher les secteurs || Hiện các ngành nghề
+Show contact options || Afficher les options de contact || Hiện các cách liên hệ
+Show About Us pages || Afficher les pages À propos || Hiện các trang giới thiệu
+Show Services pages || Afficher les pages Services || Hiện các trang dịch vụ
+Show Support pages || Afficher les pages Assistance || Hiện các trang hỗ trợ
+Show Industries pages || Afficher les pages Secteurs || Hiện các trang ngành nghề
+Show Contact pages || Afficher les pages Contact || Hiện các trang liên hệ
+What we do || Ce que nous faisons || Chúng tôi làm gì
+Websites and apps || Sites web et applications || Website và ứng dụng
+POS and checkout || Caisse et encaissement || POS và thanh toán
+Who we help || Qui nous aidons || Khách hàng của chúng tôi
+Who we are || Qui nous sommes || Chúng tôi là ai
+Our principles || Nos principes || Nguyên tắc của chúng tôi
+How a project runs || Déroulement d’un projet || Quy trình thực hiện dự án
+Common questions || Questions fréquentes || Câu hỏi thường gặp
+Restaurant website || Site de restaurant || Website nhà hàng
+Sushi website || Site de sushi || Website sushi
+POS website || Site relié à la caisse || Website kết nối POS
+Adult daycare website || Site de centre de jour || Website trung tâm người lớn
+How support works || Comment fonctionne l’assistance || Cách chúng tôi hỗ trợ
+Urgent problems || Problèmes urgents || Sự cố khẩn cấp
+Quick fixes || Dépannage rapide || Cách xử lý nhanh
+Request support || Demander de l’aide || Yêu cầu hỗ trợ
+Restaurants || Restaurants || Nhà hàng
+Retail || Commerces || Bán lẻ
+Offices || Bureaux || Văn phòng
+Salons and clinics || Salons et cliniques || Salon và phòng khám
+Warehouses || Entrepôts || Kho hàng
+Adult daycare || Centres de jour pour adultes || Chăm sóc người lớn ban ngày
+Get support || Obtenir de l’aide || Nhận hỗ trợ
+Email or phone || E-mail ou téléphone || Email hoặc điện thoại
+What happens next || Et ensuite ? || Các bước tiếp theo
+Lit in blue: || En bleu : || Sáng màu xanh:
+Services: || Services : || Dịch vụ:
+See other industries || Voir les autres secteurs || Xem các ngành khác
+Plan my business || Équiper mon entreprise || Lên kế hoạch cho tôi
+
+# --- Service names and summaries
+POS and payments || Caisse et paiements || POS và thanh toán
+Networks and Wi-Fi || Réseaux et Wi-Fi || Mạng và Wi-Fi
+Security || Sécurité || An ninh và bảo mật
+Cloud and backup || Cloud et sauvegarde || Đám mây và sao lưu
+Managed IT || Informatique gérée || Quản lý CNTT
+AI and automation || IA et automatisation || AI và tự động hóa
+Data and dashboards || Données et tableaux de bord || Dữ liệu và bảng theo dõi
+Sites, online stores and mobile apps your customers reach from anywhere. || Sites, boutiques en ligne et applications mobiles accessibles partout à vos clients. || Website, cửa hàng trực tuyến và ứng dụng di động để khách truy cập ở bất cứ đâu.
+Checkout, card readers, receipts and stock at the counter. || Encaissement, lecteurs de carte, reçus et stock au comptoir. || Tính tiền, máy đọc thẻ, hóa đơn và tồn kho ngay tại quầy.
+Cabling, access points and separate staff and guest networks. || Câblage, bornes Wi-Fi et réseaux séparés pour le personnel et les visiteurs. || Đi dây, bộ phát Wi-Fi, mạng riêng cho nhân viên và cho khách.
+Cameras and door access, plus protection for accounts, email and devices. || Caméras et contrôle des accès, avec la protection des comptes, des e-mails et des appareils. || Camera và kiểm soát cửa ra vào, cùng bảo vệ tài khoản, email và thiết bị.
+Email, files and servers moved online, with copies you can restore. || E-mails, fichiers et serveurs en ligne, avec des copies que vous pouvez restaurer. || Đưa email, tệp và máy chủ lên mạng, kèm bản sao có thể khôi phục.
+Computers set up, updated and supported by one help desk. || Ordinateurs installés, mis à jour et dépannés par un seul service d’assistance. || Máy tính được cài đặt, cập nhật và hỗ trợ bởi cùng một đội.
+Assistants that answer common questions and take over repeat tasks. || Des assistants qui répondent aux questions courantes et se chargent des tâches répétitives. || Trợ lý trả lời câu hỏi thường gặp và làm thay các việc lặp lại.
+Sales, stock and staffing on one live screen. || Ventes, stock et équipes sur un seul écran en direct. || Doanh số, tồn kho và nhân sự trên một màn hình trực tiếp.
+
+# --- Home
+Falcon Technology Inc. designs, installs and supports business technology: websites, apps, POS, cloud, networks, security, AI and data. || Falcon Technology Inc. conçoit, installe et entretient les technologies des entreprises : sites web, applications, caisses, cloud, réseaux, sécurité, IA et données. || Falcon Technology Inc. thiết kế, lắp đặt và hỗ trợ công nghệ cho doanh nghiệp: website, ứng dụng, POS, đám mây, mạng, bảo mật, AI và dữ liệu.
+A falcon with spread wings, drawn in strands of blue light || Un faucon aux ailes déployées, dessiné en filaments de lumière bleue || Chim ưng dang cánh, vẽ bằng những sợi ánh sáng xanh
+All your technology, one team || Toute votre technologie, une seule équipe || Mọi công nghệ, một đội ngũ
+Falcon Technology designs, installs and supports the systems your business runs on, from the website to the Wi-Fi. || Falcon Technology conçoit, installe et entretient les systèmes qui font tourner votre entreprise, du site web au Wi-Fi. || Falcon Technology thiết kế, lắp đặt và hỗ trợ các hệ thống vận hành doanh nghiệp của bạn, từ website đến Wi-Fi.
+Explore services || Découvrir les services || Xem dịch vụ
+Every system in the building, working together || Tous les systèmes du bâtiment, enfin ensemble || Mọi hệ thống trong tòa nhà cùng phối hợp
+Choose a service, or tap part of the building, to see where it fits. || Choisissez un service ou touchez une partie du bâtiment pour voir où il intervient. || Chọn một dịch vụ, hoặc chạm vào một phần tòa nhà, để xem vị trí của nó.
+Cutaway of a business showing where each service fits || Vue en coupe d’une entreprise montrant la place de chaque service || Hình cắt một doanh nghiệp cho thấy vị trí của từng dịch vụ
+See what each service includes || Voir le contenu de chaque service || Xem chi tiết từng dịch vụ
+Websites and apps people enjoy using || Des sites et des applications agréables à utiliser || Website và ứng dụng khách thích dùng
+Designed around your customers, built to load quickly, and easy for your own team to update. || Pensés pour vos clients, rapides à charger et faciles à mettre à jour par votre équipe. || Thiết kế theo khách hàng của bạn, tải nhanh và dễ để đội ngũ của bạn tự cập nhật.
+Sample website for an outdoor shop || Exemple de site pour un magasin de plein air || Website mẫu cho cửa hàng dã ngoại
+Sample mobile app for the same shop || Exemple d’application mobile pour le même magasin || Ứng dụng mẫu cho cùng cửa hàng
+Sample design for a made-up shop. || Exemple de design pour un magasin fictif. || Thiết kế mẫu cho một cửa hàng giả định.
+Design || Design || Thiết kế
+Your brand, your photos and a layout drawn for your business. || Votre marque, vos photos et une mise en page dessinée pour votre entreprise. || Thương hiệu, hình ảnh của bạn và bố cục vẽ riêng cho doanh nghiệp.
+Commerce || Vente en ligne || Bán hàng
+Online stores, booking and ordering, tied to your stock and calendar. || Boutiques, réservations et commandes en ligne, reliées à votre stock et à votre agenda. || Cửa hàng, đặt chỗ và đặt hàng trực tuyến, gắn với tồn kho và lịch của bạn.
+Mobile || Mobile || Di động
+Android and iPhone apps for customers or for staff in the field. || Applications Android et iPhone pour vos clients ou vos équipes sur le terrain. || Ứng dụng Android và iPhone cho khách hàng hoặc nhân viên bên ngoài.
+A checkout that knows the rest of your business || Une caisse reliée au reste de votre entreprise || Quầy thanh toán kết nối với cả doanh nghiệp
+Counter, table, kiosk and online sales in one place || Ventes au comptoir, à table, en borne et en ligne au même endroit || Bán tại quầy, tại bàn, qua kiosk và trực tuyến ở cùng một nơi
+Card, tap and mobile wallet payments || Paiements par carte, sans contact et par mobile || Thanh toán bằng thẻ, chạm và ví điện tử
+Stock that updates with each sale || Un stock mis à jour à chaque vente || Tồn kho cập nhật sau mỗi lần bán
+Receipts, tips, refunds and staff logins || Reçus, pourboires, remboursements et accès du personnel || Hóa đơn, tiền tip, hoàn tiền và tài khoản nhân viên
+Ask about POS || Nous parler de votre caisse || Hỏi về POS
+POS terminal showing a sample sale beside a card reader || Caisse affichant un exemple de vente à côté d’un lecteur de carte || Máy POS hiển thị một giao dịch mẫu cạnh máy đọc thẻ
+Support that starts before you call || Une assistance qui commence avant votre appel || Hỗ trợ trước cả khi bạn gọi
+We watch the systems we install. When something fails, an engineer who knows your setup picks it up, and you see each step. || Nous surveillons les systèmes que nous installons. En cas de panne, un technicien qui connaît votre installation s’en charge, et vous suivez chaque étape. || Chúng tôi theo dõi các hệ thống đã lắp đặt. Khi có lỗi, một kỹ thuật viên hiểu hệ thống của bạn sẽ xử lý, và bạn thấy từng bước.
+Back office printer || Imprimante du bureau || Máy in văn phòng
+Printer stops responding || L’imprimante ne répond plus || Máy in ngừng phản hồi
+Monitoring raises an alert || La surveillance déclenche une alerte || Hệ thống theo dõi báo lỗi
+Ticket opened || Ticket ouvert || Đã tạo phiếu hỗ trợ
+Your manager gets a message || Votre responsable reçoit un message || Quản lý của bạn nhận tin nhắn
+Engineer connects remotely || Un technicien se connecte à distance || Kỹ thuật viên kết nối từ xa
+Finds a changed network address || Il repère une adresse réseau modifiée || Phát hiện địa chỉ mạng bị thay đổi
+Printing again || L’impression reprend || Máy in hoạt động lại
+Address fixed so it can’t recur || Adresse fixée pour éviter toute récidive || Cố định địa chỉ để lỗi không lặp lại
+Example of how a ticket runs. Your response times are set in your support plan. || Exemple de traitement d’un ticket. Vos délais de réponse sont fixés dans votre contrat d’assistance. || Ví dụ về một phiếu hỗ trợ. Thời gian phản hồi được ghi trong gói hỗ trợ của bạn.
+Built for the way you work || Adapté à votre façon de travailler || Phù hợp với cách bạn làm việc
+What each kind of business usually needs first. || Ce dont chaque type d’entreprise a généralement besoin en premier. || Những gì mỗi loại hình kinh doanh thường cần trước tiên.
+POS, online ordering, kitchen screens and guest Wi-Fi || Caisse, commande en ligne, écrans de cuisine et Wi-Fi pour les clients || POS, đặt món trực tuyến, màn hình bếp và Wi-Fi cho khách
+Checkout, stock, an online store and security cameras || Encaissement, stock, boutique en ligne et caméras de sécurité || Thanh toán, tồn kho, cửa hàng trực tuyến và camera an ninh
+Laptops, email, file sharing, backups and a help desk || Ordinateurs portables, e-mails, partage de fichiers, sauvegardes et assistance || Laptop, email, chia sẻ tệp, sao lưu và bộ phận hỗ trợ
+Online booking, reminders, payments and protected client records || Réservation en ligne, rappels, paiements et dossiers clients protégés || Đặt hẹn trực tuyến, nhắc hẹn, thanh toán và hồ sơ khách được bảo vệ
+Full-floor Wi-Fi, barcode scanning, access control and live dashboards || Wi-Fi sur toute la surface, lecture de codes-barres, contrôle des accès et tableaux de bord en direct || Wi-Fi phủ toàn kho, quét mã vạch, kiểm soát ra vào và bảng theo dõi trực tiếp
+Attendance, visitor access, family updates and a website that is easy to read || Présences, accès des visiteurs, nouvelles aux familles et site facile à lire || Điểm danh, quản lý khách thăm, thông tin cho gia đình và website dễ đọc
+
+# --- Drawings on the home page
+Northline || Northline || Northline
+Tents || Tentes || Lều
+Packs || Sacs || Ba lô
+Repairs || Atelier || Sửa chữa
+Visit || Visite || Ghé thăm
+Sleep above || Dormir dans || Ngủ trên
+the clouds || les nuages || tầng mây
+Shop tents || Voir les tentes || Mua lều
+Ridge tent || Tente Ridge || Lều Ridge
+Two people, 1.8 kg || 2 personnes, 1,8 kg || Hai người, 1,8 kg
+Add to bag || Ajouter || Thêm vào giỏ
+Trail pack, 30 L || Sac trail, 30 L || Ba lô leo núi, 30 L
+Wool socks × 2 || Chaussettes laine × 2 || Vớ len × 2
+Steel bottle || Gourde en acier || Bình nước thép
+Current sale || Vente en cours || Đơn hiện tại
+Total || Total || Tổng cộng
+Take payment || Encaisser || Thanh toán
+Tap to pay || Sans contact || Chạm để trả
+
+# --- About Us
+About Falcon Technology Inc.: one team for your website, checkout, network and computers. || À propos de Falcon Technology Inc. : une seule équipe pour votre site, votre caisse, votre réseau et vos ordinateurs. || Giới thiệu Falcon Technology Inc.: một đội ngũ cho website, quầy thanh toán, mạng và máy tính của bạn.
+About Falcon Technology || À propos de Falcon Technology || Về Falcon Technology
+We are a technology services company. Businesses come to us so they can deal with one team instead of a separate vendor for the website, the checkout, the network and the computers. || Nous sommes une société de services technologiques. Les entreprises font appel à nous pour avoir une seule équipe, plutôt qu’un prestataire différent pour le site, la caisse, le réseau et les ordinateurs. || Chúng tôi là công ty dịch vụ công nghệ. Doanh nghiệp tìm đến chúng tôi để làm việc với một đội ngũ duy nhất, thay vì mỗi nhà cung cấp riêng cho website, quầy thanh toán, mạng và máy tính.
+Plain language || Un langage clair || Nói dễ hiểu
+We explain the options and the costs without jargon. || Nous expliquons les options et les coûts sans jargon. || Chúng tôi giải thích lựa chọn và chi phí, không dùng thuật ngữ khó.
+The right size || La juste mesure || Vừa đủ nhu cầu
+We keep what already works and recommend only what you need. || Nous gardons ce qui fonctionne et ne recommandons que le nécessaire. || Chúng tôi giữ những gì đang chạy tốt và chỉ đề xuất thứ bạn cần.
+Responsible for the whole system || Responsables de l’ensemble || Chịu trách nhiệm toàn hệ thống
+When two systems don’t talk to each other, solving it is our job. || Quand deux systèmes ne communiquent pas, c’est à nous de régler le problème. || Khi hai hệ thống không kết nối được với nhau, việc xử lý là của chúng tôi.
+One plan, start to finish || Un seul plan, du début à la fin || Một kế hoạch, từ đầu đến cuối
+Look || Observer || Khảo sát
+We visit, list what you have and find what is slowing you down. || Nous venons sur place, recensons votre matériel et repérons ce qui vous ralentit. || Chúng tôi đến tận nơi, ghi lại những gì bạn có và tìm ra điều đang làm bạn chậm lại.
+Plan || Planifier || Lên kế hoạch
+You get a design, a schedule and a written price before work begins. || Vous recevez un projet, un calendrier et un prix écrit avant le début des travaux. || Bạn nhận bản thiết kế, lịch trình và báo giá bằng văn bản trước khi bắt đầu.
+Build || Réaliser || Thực hiện
+We install and test around your opening hours, then train your team. || Nous installons et testons en fonction de vos horaires, puis formons votre équipe. || Chúng tôi lắp đặt và kiểm tra theo giờ mở cửa của bạn, rồi hướng dẫn nhân viên.
+We monitor, update and improve the systems as you grow. || Nous surveillons, mettons à jour et améliorons les systèmes à mesure que vous grandissez. || Chúng tôi theo dõi, cập nhật và cải tiến hệ thống khi bạn phát triển.
+Not answered here? || Votre question n’est pas ici ? || Chưa thấy câu trả lời?
+Ask us directly || Posez-la-nous directement || Hỏi chúng tôi trực tiếp
+Do I have to take every service? || Dois-je prendre tous les services ? || Tôi có phải dùng tất cả dịch vụ không?
+No. Start with one and add others when you need them. || Non. Commencez par un seul et ajoutez-en selon vos besoins. || Không. Hãy bắt đầu với một dịch vụ và thêm khi cần.
+Will you replace what I already have? || Allez-vous remplacer ce que j’ai déjà ? || Các bạn có thay hết những gì tôi đang có không?
+Only when there is a reason to. We list what you have first and keep what works. || Seulement s’il y a une bonne raison. Nous faisons d’abord l’inventaire et gardons ce qui fonctionne. || Chỉ khi có lý do. Chúng tôi kiểm kê trước và giữ lại những gì còn tốt.
+When do I find out the price? || Quand vais-je connaître le prix ? || Khi nào tôi biết giá?
+Before work begins. You get a design, a schedule and a written price to approve. || Avant le début des travaux. Vous recevez un projet, un calendrier et un prix écrit à approuver. || Trước khi bắt đầu. Bạn nhận bản thiết kế, lịch trình và báo giá bằng văn bản để duyệt.
+What happens after installation? || Que se passe-t-il après l’installation ? || Sau khi lắp đặt thì sao?
+We train your team. With a support plan, we also monitor and update the systems. || Nous formons votre équipe. Avec un contrat d’assistance, nous surveillons et mettons aussi à jour les systèmes. || Chúng tôi hướng dẫn nhân viên của bạn. Với gói hỗ trợ, chúng tôi còn theo dõi và cập nhật hệ thống.
+See how support works || Voir comment fonctionne l’assistance || Xem cách chúng tôi hỗ trợ
+Ready to talk? || Envie d’en parler ? || Sẵn sàng trao đổi?
+
+# --- Contact
+Contact Falcon Technology Inc. about websites, POS, networks, security, cloud, IT support, AI or data. || Contactez Falcon Technology Inc. pour vos sites web, caisses, réseaux, sécurité, cloud, assistance informatique, IA ou données. || Liên hệ Falcon Technology Inc. về website, POS, mạng, bảo mật, đám mây, hỗ trợ CNTT, AI hoặc dữ liệu.
+Tell us what you want to fix or build || Dites-nous quoi réparer ou créer || Bạn muốn sửa hay xây dựng điều gì?
+Choose the services you have in mind. If you’re not sure, describe the problem. || Choisissez les services qui vous intéressent. En cas de doute, décrivez le problème. || Chọn dịch vụ bạn quan tâm. Nếu chưa chắc, hãy mô tả vấn đề.
+Sample contact details. || Coordonnées d’exemple. || Thông tin liên hệ mẫu.
+Your name || Votre nom || Tên của bạn
+Company || Entreprise || Công ty
+Phone or email || Téléphone ou e-mail || Điện thoại hoặc email
+What’s going on? || De quoi s’agit-il ? || Bạn đang cần gì?
+Write my request || Rédiger ma demande || Soạn yêu cầu
+Request sent. || Demande envoyée. || Đã gửi yêu cầu.
+Thank you. We’ll reply using the contact details you gave. || Merci. Nous vous répondrons aux coordonnées indiquées. || Cảm ơn bạn. Chúng tôi sẽ trả lời theo thông tin liên hệ bạn đã cung cấp.
+Open email || Ouvrir l’e-mail || Mở email
+Copy text || Copier le texte || Sao chép
+We reply || Nous répondons || Chúng tôi trả lời
+By phone or email, using the contact details you gave. || Par téléphone ou e-mail, aux coordonnées indiquées. || Qua điện thoại hoặc email, theo thông tin bạn đã cung cấp.
+We take a look || Nous examinons || Chúng tôi xem xét
+A call or a visit to see what you have and what you need. || Un appel ou une visite pour voir ce que vous avez et ce qu’il vous faut. || Một cuộc gọi hoặc buổi ghé thăm để xem bạn đang có gì và cần gì.
+You get a plan || Vous recevez un plan || Bạn nhận kế hoạch
+A design, a schedule and a written price. You decide whether to go ahead. || Un projet, un calendrier et un prix écrit. À vous de décider de la suite. || Bản thiết kế, lịch trình và báo giá bằng văn bản. Bạn quyết định có làm tiếp hay không.
+Send request || Envoyer la demande || Gửi yêu cầu
+Sending… || Envoi en cours… || Đang gửi…
+Project request || Demande de projet || Yêu cầu dự án
+Name || Nom || Tên
+Reply to || Répondre à || Trả lời qua
+Not sure yet || Pas encore décidé || Chưa chắc
+Ready, but not sent yet. Open it in your email app, or copy it. || Prête, mais pas encore envoyée. Ouvrez-la dans votre messagerie ou copiez-la. || Đã soạn xong nhưng chưa gửi. Hãy mở trong ứng dụng email hoặc sao chép.
+We could not confirm that your request was sent. Please send it from your email app, or copy it. || Nous n’avons pas pu confirmer l’envoi de votre demande. Envoyez-la depuis votre messagerie ou copiez-la. || Chúng tôi chưa xác nhận được yêu cầu đã gửi. Vui lòng gửi từ ứng dụng email hoặc sao chép.
+Copied || Copié || Đã sao chép
+Select the text to copy || Sélectionnez le texte à copier || Hãy chọn văn bản để sao chép
+I’m interested in || Projet souhaité || Tôi quan tâm đến
+
+# --- Support
+IT and POS support from Falcon Technology Inc., with quick fixes for common faults. || Assistance informatique et caisse par Falcon Technology Inc., avec des solutions rapides aux pannes courantes. || Hỗ trợ CNTT và POS từ Falcon Technology Inc., kèm cách xử lý nhanh các lỗi thường gặp.
+Help from people who know your setup || L’aide de gens qui connaissent votre installation || Được giúp bởi người hiểu hệ thống của bạn
+We keep a record of the equipment and accounts we look after, so you don’t have to explain them each time. || Nous tenons un registre du matériel et des comptes que nous gérons, pour vous éviter de tout réexpliquer. || Chúng tôi lưu hồ sơ thiết bị và tài khoản mình quản lý, nên bạn không phải giải thích lại mỗi lần.
+Ask about a support plan || Demander un contrat d’assistance || Hỏi về gói hỗ trợ
+Try a quick fix || Essayer un dépannage rapide || Thử cách xử lý nhanh
+The most urgent problem goes first || Le plus urgent passe en premier || Sự cố khẩn cấp nhất được ưu tiên
+Tell us what has stopped working and who it affects. That decides the order. || Dites-nous ce qui ne marche plus et qui est touché. C’est ce qui fixe l’ordre. || Cho chúng tôi biết cái gì ngừng hoạt động và ai bị ảnh hưởng. Đó là căn cứ để xếp thứ tự.
+Business stopped || Activité à l’arrêt || Kinh doanh bị ngừng
+No payments, no internet, or a suspected break-in to an account. This moves ahead of everything else. || Plus de paiements, plus d’internet, ou un compte peut-être piraté. Cela passe avant tout le reste. || Không thanh toán được, mất internet, hoặc nghi tài khoản bị xâm nhập. Việc này được ưu tiên trước hết.
+Work slowed || Travail ralenti || Công việc bị chậm
+One computer, printer or person is stuck while everyone else carries on. || Un ordinateur, une imprimante ou une personne est bloqué, les autres continuent. || Một máy tính, máy in hoặc một người bị kẹt trong khi mọi người vẫn làm việc.
+Question or change || Question ou modification || Câu hỏi hoặc thay đổi
+New starter, new device, a price update or advice. We agree a time that suits you. || Nouvel employé, nouvel appareil, prix à modifier ou conseil. Nous convenons d’un moment qui vous arrange. || Nhân viên mới, thiết bị mới, đổi giá hoặc cần tư vấn. Chúng tôi hẹn giờ thuận tiện cho bạn.
+Quick fixes to try first || À essayer en premier || Cách xử lý nhanh nên thử trước
+These solve many everyday faults. If one doesn’t help, stop there and contact us. || Ces gestes règlent bien des pannes courantes. Si cela ne suffit pas, arrêtez-vous là et contactez-nous. || Các cách này xử lý được nhiều lỗi hằng ngày. Nếu không hiệu quả, hãy dừng lại và liên hệ chúng tôi.
+The internet is down || Internet ne fonctionne plus || Mất internet
+Check whether every device is affected or only one. || Vérifiez si tous les appareils sont touchés ou un seul. || Kiểm tra xem tất cả thiết bị đều bị hay chỉ một.
+Unplug the modem and router, wait 30 seconds, then plug in the modem first. || Débranchez le modem et le routeur, attendez 30 secondes, puis rebranchez le modem en premier. || Rút điện modem và router, chờ 30 giây, rồi cắm modem trước.
+Give it five minutes to reconnect before testing again. || Laissez cinq minutes à la connexion pour se rétablir avant de réessayer. || Chờ năm phút để kết nối lại rồi mới thử.
+The card reader is offline || Le lecteur de carte est hors ligne || Máy đọc thẻ mất kết nối
+Check that it has power and shows the right Wi-Fi network. || Vérifiez qu’il est alimenté et affiche le bon réseau Wi-Fi. || Kiểm tra máy có điện và đang ở đúng mạng Wi-Fi.
+Restart the reader, then the POS screen. || Redémarrez le lecteur, puis l’écran de caisse. || Khởi động lại máy đọc thẻ, rồi đến màn hình POS.
+Before charging again, check whether the last payment already went through. || Avant d’encaisser à nouveau, vérifiez si le dernier paiement est déjà passé. || Trước khi tính tiền lại, kiểm tra xem lần thanh toán vừa rồi đã thành công chưa.
+The printer won’t print || L’imprimante n’imprime pas || Máy in không in
+Look for a paper jam, an open cover or a warning light. || Cherchez un bourrage papier, un capot ouvert ou un voyant d’alerte. || Xem có kẹt giấy, nắp mở hoặc đèn cảnh báo không.
+Clear waiting jobs, then turn the printer off and on. || Supprimez les impressions en attente, puis éteignez et rallumez l’imprimante. || Xóa các lệnh in đang chờ, rồi tắt và bật lại máy in.
+For receipt printers, check that the paper roll is the right way round. || Pour une imprimante à reçus, vérifiez que le rouleau est dans le bon sens. || Với máy in hóa đơn, kiểm tra cuộn giấy đã lắp đúng chiều.
+Someone can’t sign in || Quelqu’un ne peut pas se connecter || Có người không đăng nhập được
+Check Caps Lock and the exact email address. || Vérifiez la touche Verr. Maj et l’adresse e-mail exacte. || Kiểm tra phím Caps Lock và địa chỉ email chính xác.
+Use the official “Forgot password” link on the sign-in page. || Utilisez le lien officiel « Mot de passe oublié » de la page de connexion. || Dùng liên kết “Quên mật khẩu” chính thức trên trang đăng nhập.
+If a sign-in code arrives that nobody asked for, don’t share it. Tell us. || Si un code de connexion arrive sans que personne l’ait demandé, ne le partagez pas. Prévenez-nous. || Nếu nhận được mã đăng nhập mà không ai yêu cầu, đừng chia sẻ. Hãy báo cho chúng tôi.
+I clicked a suspicious link || J’ai cliqué sur un lien suspect || Tôi đã bấm vào liên kết đáng ngờ
+Disconnect that device from the internet, but leave it switched on. || Déconnectez cet appareil d’internet, mais laissez-le allumé. || Ngắt thiết bị đó khỏi internet, nhưng vẫn để máy bật.
+From another device, change the password for the account involved. || Depuis un autre appareil, changez le mot de passe du compte concerné. || Dùng thiết bị khác để đổi mật khẩu của tài khoản liên quan.
+Contact us straight away, even if nothing seems wrong. || Contactez-nous immédiatement, même si tout semble normal. || Liên hệ chúng tôi ngay, dù mọi thứ có vẻ bình thường.
